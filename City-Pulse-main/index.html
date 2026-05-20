@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CITY PULSE — Feel the Beat of the City. A fictional futuristic urban music and culture festival." />
+  <title>CITY PULSE | Feel the Beat of the City</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-loader" aria-label="Loading CITY PULSE website">
+    <div class="loader-orb"></div>
+    <p>Charging the city pulse...</p>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header" id="siteHeader">
+    <a class="nav-logo" href="#home" aria-label="CITY PULSE home">
+      <span>City</span><strong>Pulse</strong>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-menu" id="navMenu" aria-label="Primary navigation">
+      <a href="#home">Home</a>
+      <a href="#lineup">Lineup</a>
+      <a href="#experience">Experience</a>
+      <a href="#tickets">Tickets</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-layer" id="home" data-theme="hero">
+     
+      <div class="hero-bg" aria-hidden="true">
+        <div class="skyline skyline-back"></div>
+        <div class="skyline skyline-mid"></div>
+        <div class="skyline skyline-front"></div>
+        <div class="pulse-grid"></div>
+        <div class="neon-noise"></div>
+      </div>
+
+      <div class="hero-content reveal-up">
+        <p class="eyebrow">NYC • TOKYO • SEOUL ENERGY</p>
+        <h1 class="hero-logo" aria-label="CITY PULSE">
+          <span>CITY</span>
+          <span>PULSE</span>
+        </h1>
+        <p class="tagline">Feel the Beat of the City</p>
+        <div class="hero-actions">
+          <a href="#tickets" class="btn btn-primary magnetic">Buy Tickets</a>
+          <a href="#lineup" class="btn btn-glass">Explore Lineup</a>
+        </div>
+      </div>
+
+      <div class="countdown glass-card reveal-up" aria-label="Festival countdown timer">
+        <div><span id="days">00</span><small>Days</small></div>
+        <div><span id="hours">00</span><small>Hours</small></div>
+        <div><span id="minutes">00</span><small>Min</small></div>
+        <div><span id="seconds">00</span><small>Sec</small></div>
+      </div>
+
+      <a href="#intro" class="scroll-indicator" aria-label="Scroll to intro section">
+        <span></span>
+        <small>Scroll</small>
+      </a>
+    </section>
+
+    <section class="intro section-layer" id="intro" data-theme="intro">
+      <div class="container split-grid">
+        <div class="section-copy reveal-left">
+          <p class="eyebrow">The city becomes the stage</p>
+          <h2>Three nights inside a neon metropolis of sound, style, food, and after-dark culture.</h2>
+          <p>CITY PULSE is a fictional global urban festival built for rooftop dreamers, underground dancers, streetwear collectors, food explorers, and late-night music lovers.</p>
+        </div>
+        <div class="city-card-stack reveal-right" aria-hidden="true">
+          <article class="floating-card card-one">Live Music</article>
+          <article class="floating-card card-two">Street Culture</article>
+          <article class="floating-card card-three">Nightlife</article>
+        </div>
+      </div>
+    </section>
+
+    <section class="story section-layer" id="story" data-theme="story">
+      <div class="story-visuals" aria-hidden="true">
+        
+        <div class="parallax-building building-a"></div>
+        <div class="parallax-building building-b"></div>
+        <div class="parallax-building building-c"></div>
+        <div class="light-beam beam-one"></div>
+        <div class="light-beam beam-two"></div>
+      </div>
+      <div class="container story-grid">
+        <div class="story-step reveal-up">
+          <span>01</span>
+          <h3>Enter the pulse tunnel</h3>
+          <p>LED corridors sync to the crowd’s movement, unlocking each festival district as the city wakes up.</p>
+        </div>
+        <div class="story-step reveal-up">
+          <span>02</span>
+          <h3>Follow the skyline bass</h3>
+          <p>Massive stages rise between digital skyscrapers, rooftop screens, and panoramic city light shows.</p>
+        </div>
+        <div class="story-step reveal-up">
+          <span>03</span>
+          <h3>Own the afterglow</h3>
+          <p>After-hours lounges, fashion drops, art installations, and DJ takeovers keep the city moving.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="lineup section-layer" id="lineup" data-theme="lineup">
+      <div class="container">
+        <div class="section-heading reveal-up">
+          <p class="eyebrow">Lineup transmission</p>
+          <h2>Artists across every signal.</h2>
+          <p>Fictional headliners, DJs, and rising acts staged across neon districts.</p>
+        </div>
+
+        <div class="stage-tabs reveal-up" role="tablist" aria-label="Lineup stage categories">
+          <button class="stage-tab active" data-stage="all" role="tab" aria-selected="true">All</button>
+          <button class="stage-tab" data-stage="headliner" role="tab" aria-selected="false">Headliners</button>
+          <button class="stage-tab" data-stage="rising" role="tab" aria-selected="false">Rising</button>
+          <button class="stage-tab" data-stage="dj" role="tab" aria-selected="false">DJs</button>
+        </div>
+
+        <div class="artist-grid">
+          <article class="artist-card reveal-up" data-stage="headliner">
+            
+            <div class="artist-image artist-one"></div>
+            <div class="artist-info">
+              <small>Headliner • Pulse Mainframe</small>
+              <h3>NOVA SAINT</h3>
+              <p>Synth-pop anthems with stadium-scale laser choreography.</p>
+            </div>
+          </article>
+          <article class="artist-card reveal-up" data-stage="headliner">
+            
+            <div class="artist-image artist-two"></div>
+            <div class="artist-info">
+              <small>Headliner • Skyline Stage</small>
+              <h3>METRO VELVET</h3>
+              <p>Luxury rap, future R&amp;B, and cinematic bass drops.</p>
+            </div>
+          </article>
+          <article class="artist-card reveal-up" data-stage="rising">
+            
+            <div class="artist-image artist-three"></div>
+            <div class="artist-info">
+              <small>Rising • Neon Alley</small>
+              <h3>KAI ELECTRIC</h3>
+              <p>Hyperpop vocals layered over club-ready city rhythms.</p>
+            </div>
+          </article>
+          <article class="artist-card reveal-up" data-stage="rising">
+           
+            <div class="artist-image artist-four"></div>
+            <div class="artist-info">
+              <small>Rising • Street Grid</small>
+              <h3>JUNO WEST</h3>
+              <p>Alternative soul and street poetry from the underground.</p>
+            </div>
+          </article>
+          <article class="artist-card reveal-up" data-stage="dj">
+           
+            <div class="artist-image artist-five"></div>
+            <div class="artist-info">
+              <small>DJ • Night Stage</small>
+              <h3>DJ CHROMA</h3>
+              <p>Tech-house, neon trance, and sunrise rooftop sets.</p>
+            </div>
+          </article>
+          <article class="artist-card reveal-up" data-stage="dj">
+            
+            <div class="artist-image artist-six"></div>
+            <div class="artist-info">
+              <small>DJ • Pulse Warehouse</small>
+              <h3>VOLT RUNNER</h3>
+              <p>Warehouse techno built for a midnight crowd surge.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats section-layer" aria-label="Festival statistics" data-theme="stats">
+      <div class="container stats-grid">
+        <div class="stat-card glass-card reveal-up">
+          <span class="counter" data-target="72">0</span>
+          <p>Artists</p>
+        </div>
+        <div class="stat-card glass-card reveal-up">
+          <span class="counter" data-target="9">0</span>
+          <p>Stages</p>
+        </div>
+        <div class="stat-card glass-card reveal-up">
+          <span class="counter" data-target="34">0</span>
+          <p>Food Labs</p>
+        </div>
+        <div class="stat-card glass-card reveal-up">
+          <span class="counter" data-target="120">0</span>
+          <p>City Moments</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience section-layer" id="experience" data-theme="experience">
+      <div class="container">
+        <div class="section-heading reveal-up">
+          <p class="eyebrow">Beyond the stages</p>
+          <h2>Five districts. One electric city.</h2>
+        </div>
+
+        <div class="experience-grid">
+          <article class="experience-card reveal-up">
+            <div class="experience-icon">🍜</div>
+            <h3>Food District</h3>
+            <p>Late-night ramen, gourmet tacos, dessert labs, coffee bars, and zero-proof mixology.</p>
+          </article>
+          <article class="experience-card reveal-up">
+            <div class="experience-icon">🧥</div>
+            <h3>Streetwear Market</h3>
+            <p>Limited capsule drops, custom sneaker stations, pop-up designers, and styling booths.</p>
+          </article>
+          <article class="experience-card reveal-up">
+            <div class="experience-icon">🎨</div>
+            <h3>Art Zone</h3>
+            <p>Interactive light sculptures, projection murals, AI portraits, and immersive tunnel rooms.</p>
+          </article>
+          <article class="experience-card reveal-up">
+            <div class="experience-icon">🌙</div>
+            <h3>Night Stage</h3>
+            <p>After-dark DJ takeovers, skyline lasers, bass towers, and underground club energy.</p>
+          </article>
+          <article class="experience-card wide reveal-up">
+            <div class="experience-icon">🏙️</div>
+            <h3>Skyline Lounge</h3>
+            <p>Elevated viewing decks, city cocktails, premium seating, phone charging bars, and private acoustic sets.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="tickets section-layer" id="tickets" data-theme="tickets">
+      <div class="container">
+        <div class="section-heading reveal-up">
+          <p class="eyebrow">Access levels</p>
+          <h2>Choose your signal.</h2>
+          <p>Functional ticket buttons open an interactive purchase modal with quantity and validation.</p>
+        </div>
+
+        <div class="ticket-grid">
+          <article class="ticket-card glass-card reveal-up" data-ticket="General Admission" data-price="149">
+            <p class="ticket-kicker">City Entry</p>
+            <h3>General Admission</h3>
+            <strong>$149</strong>
+            <ul>
+              <li>3-day festival access</li>
+              <li>All public stages</li>
+              <li>Food District entry</li>
+              <li>Art Zone access</li>
+            </ul>
+            <button class="btn btn-primary buy-ticket">Select GA</button>
+          </article>
+          <article class="ticket-card glass-card featured reveal-up" data-ticket="VIP" data-price="329">
+            <p class="ticket-kicker">Best Value</p>
+            <h3>VIP</h3>
+            <strong>$329</strong>
+            <ul>
+              <li>VIP viewing decks</li>
+              <li>Fast-lane entry</li>
+              <li>Private lounges</li>
+              <li>Exclusive merch lane</li>
+            </ul>
+            <button class="btn btn-primary buy-ticket">Select VIP</button>
+          </article>
+          <article class="ticket-card glass-card reveal-up" data-ticket="Pulse Elite" data-price="699">
+            <p class="ticket-kicker">Ultra Premium</p>
+            <h3>Pulse Elite</h3>
+            <strong>$699</strong>
+            <ul>
+              <li>All VIP benefits</li>
+              <li>Skyline Lounge access</li>
+              <li>Artist viewing platform</li>
+              <li>Concierge festival entry</li>
+            </ul>
+            <button class="btn btn-primary buy-ticket">Select Elite</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section-layer" id="gallery" data-theme="gallery">
+      <div class="container">
+        <div class="section-heading reveal-up">
+          <p class="eyebrow">Visual archive</p>
+          <h2>Festival moments in motion.</h2>
+        </div>
+
+        <div class="gallery-shell reveal-up">
+          <button class="slider-btn prev" id="prevSlide" aria-label="Previous gallery image">‹</button>
+          <div class="gallery-slider" id="gallerySlider" aria-live="polite">
+            
+            <article class="gallery-slide active">
+              <div class="gallery-image gallery-one"></div>
+              <div class="gallery-caption">
+                <h3>Neon Skyline Arrival</h3>
+                <p>The city lights up as the first beat drops.</p>
+              </div>
+            </article>
+            <article class="gallery-slide">
+              <div class="gallery-image gallery-two"></div>
+              <div class="gallery-caption">
+                <h3>Pulse Tunnel</h3>
+                <p>Immersive LED pathways react to every step.</p>
+              </div>
+            </article>
+            <article class="gallery-slide">
+              <div class="gallery-image gallery-three"></div>
+              <div class="gallery-caption">
+                <h3>Streetwear District</h3>
+                <p>Fashion, music, and city culture collide.</p>
+              </div>
+            </article>
+            <article class="gallery-slide">
+              <div class="gallery-image gallery-four"></div>
+              <div class="gallery-caption">
+                <h3>Night Stage Surge</h3>
+                <p>Lasers, bass, and the after-dark crowd wave.</p>
+              </div>
+            </article>
+          </div>
+          <button class="slider-btn next" id="nextSlide" aria-label="Next gallery image">›</button>
+        </div>
+
+        <div class="slider-dots" id="sliderDots" aria-label="Gallery pagination"></div>
+      </div>
+    </section>
+
+    <section class="faq section-layer" id="faq" data-theme="faq">
+      <div class="container faq-grid">
+        <div class="section-copy reveal-left">
+          <p class="eyebrow">Know before you glow</p>
+          <h2>FAQ for the city crowd.</h2>
+          <p>Everything guests need before entering the pulse.</p>
+        </div>
+        <div class="faq-list reveal-right">
+          <article class="faq-item active">
+            <button class="faq-question" aria-expanded="true">
+              When does CITY PULSE happen?
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>CITY PULSE is presented as a fictional three-night festival weekend, Friday through Sunday, with gates opening at 2 PM daily.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Are tickets refundable?
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>All fictional ticket sales are final. In a real deployment, connect this section to your event policy and ticketing provider.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              Is the festival mobile-friendly?
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Yes. The website and festival concept are designed for mobile-first discovery, fast navigation, and responsive layouts.</p>
+            </div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" aria-expanded="false">
+              What should I bring?
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>Bring your digital ticket, photo ID, comfortable shoes, a charged phone, and your best night-city look.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-layer" id="contact" data-theme="contact">
+      <div class="container contact-grid">
+        <div class="section-copy reveal-left">
+          <p class="eyebrow">Stay connected</p>
+          <h2>Join the pulse list.</h2>
+          <p>Get fictional lineup drops, capsule merch news, ticket alerts, and city culture updates.</p>
+        </div>
+        <form class="newsletter glass-card reveal-right" id="newsletterForm" novalidate>
+          <label for="email">Email address</label>
+          <div class="newsletter-row">
+            <input type="email" id="email" placeholder="you@citypulse.com" autocomplete="email" required />
+            <button class="btn btn-primary" type="submit">Sign Up</button>
+          </div>
+          <small class="form-message" id="newsletterMessage"></small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="footer-logo" href="#home"><span>City</span><strong>Pulse</strong></a>
+        <p>Feel the Beat of the City</p>
+      </div>
+      <div>
+        <h4>Social</h4>
+        <div class="social-links" aria-label="Social links">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="TikTok">TT</a>
+          <a href="#" aria-label="YouTube">YT</a>
+          <a href="#" aria-label="X">X</a>
+        </div>
+      </div>
+      <div>
+        <h4>Sponsors</h4>
+        <div class="sponsor-row" aria-label="Fictional sponsors">
+          <span>NEON+</span>
+          <span>VOLT</span>
+          <span>SKYLAB</span>
+        </div>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>hello@citypulse.example<br />Press: media@citypulse.example</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <div class="modal" id="ticketModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel glass-card">
+      <button class="modal-close" data-close-modal aria-label="Close ticket modal">×</button>
+      <p class="eyebrow">Secure your signal</p>
+      <h2 id="modalTitle">Ticket Checkout</h2>
+      <form id="ticketForm" novalidate>
+        <input type="hidden" id="ticketType" />
+        <input type="hidden" id="ticketPrice" />
+
+        <div class="form-grid">
+          <label>
+            Full Name
+            <input type="text" id="buyerName" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" id="buyerEmail" placeholder="you@example.com" required />
+          </label>
+        </div>
+
+        <label>
+          Quantity
+          <div class="quantity-control">
+            <button type="button" id="decreaseQty" aria-label="Decrease quantity">−</button>
+            <input type="number" id="quantity" min="1" max="8" value="1" required />
+            <button type="button" id="increaseQty" aria-label="Increase quantity">+</button>
+          </div>
+        </label>
+
+        <div class="ticket-summary">
+          <span id="summaryTicket">General Admission</span>
+          <strong id="summaryTotal">$149</strong>
+        </div>
+
+        <button class="btn btn-primary full" type="submit">Confirm Purchase</button>
+        <small class="form-message" id="ticketMessage"></small>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
